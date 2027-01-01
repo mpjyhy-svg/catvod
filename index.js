@@ -30925,6 +30925,7 @@ async function handle(req7, res) {
       const sites2 = [["douban", "「荐」豆瓣｜禁止倒卖 违者封禁IP"], ...DIRECT.sites.map((x) => [x.key, x.name]), ...allSites().flatMap(([k, n]) => k === "kuku" ? [[k, "「盘」" + n], ["yvora", "「盘」YVORA盘"]] : [[k, "「盘」" + n]]), ["pomo", "「盘」POMO原盘"], ["setting", "配置中心"]].map(([key, name]) => ({ key, name, type: 3, api: `/spider/${key}/3`, ...key === "douban" ? { indexs: 1 } : {} }));
       return send(200, { video: { sites: sites2 }, read: { sites: [] }, comic: { sites: [] }, music: { sites: [] }, pan: { sites: [] }, color: [] });
     }
+    if (await DIRECT.serve(req7, res)) return;
     if (path === "/img") return await image(req7, res);
     if (path.startsWith("/proxy/")) {
       const it = streams.get(path.slice(7));
