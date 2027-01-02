@@ -33,6 +33,92 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
+// src/web.html
+var require_web = __commonJS({
+  "src/web.html"(exports2, module2) {
+    module2.exports = `<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090d18">
+<title>YVORA · 配置中心</title>
+<style>
+:root{--bg:#090d18;--panel:#111827;--panel2:#151f31;--line:rgba(165,185,220,.13);--muted:#8b9ab3;--text:#eef4ff;--cyan:#64e4df;--blue:#789cff;--purple:#a88bff;--good:#56d6a0;--warn:#ffc66d;--radius:20px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 85% -10%,rgba(85,112,255,.19),transparent 60%),radial-gradient(700px 450px at -10% 20%,rgba(55,213,207,.10),transparent 60%),var(--bg);color:var(--text);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1240px;margin:auto;padding:26px 22px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.logo{width:43px;height:43px;border-radius:15px;background:linear-gradient(135deg,#61e6dc,#6c8fff 58%,#a58bff);display:grid;place-items:center;color:#07111d;font-weight:900;font-size:20px;box-shadow:0 8px 28px #668cff35}.brand h1{font-size:17px;letter-spacing:2px;margin:0}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2.4px}.topright{display:flex;align-items:center;gap:10px}.status{border:1px solid #56d6a044;background:#56d6a012;color:var(--good);padding:7px 11px;border-radius:30px;font-size:11px}.version{color:var(--muted);font-size:11px}
+.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:28px;padding:30px;background:linear-gradient(115deg,rgba(24,40,66,.94),rgba(17,25,43,.88));box-shadow:0 18px 55px #0003;margin-bottom:18px}.hero:after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;right:5%;top:-145px;background:linear-gradient(135deg,#62e4db55,#8b83ff22);filter:blur(2px)}.hero h2{font-size:clamp(25px,4vw,37px);line-height:1.2;margin:0 0 10px;letter-spacing:1px}.hero p{color:#aab9d0;margin:0;max-width:580px}.hero .tagline{font-size:10px;color:var(--cyan);letter-spacing:3px;margin-bottom:13px}.hero-actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap;position:relative;z-index:1}
+.btn{border:1px solid var(--line);border-radius:12px;padding:10px 15px;color:var(--text);background:#ffffff08;transition:.2s}.btn:hover{transform:translateY(-1px);border-color:#64e4df77}.btn.primary{background:linear-gradient(110deg,#61ded6,#819cff);color:#07111d;border:0;font-weight:750}.btn.subtle{color:#b9c7dd}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:18px}.nav,.content-card,.stat{background:linear-gradient(145deg,rgba(20,30,48,.94),rgba(14,22,37,.94));border:1px solid var(--line);border-radius:var(--radius)}.nav{padding:12px;height:max-content;position:sticky;top:14px}.nav-label{font-size:10px;color:#667792;letter-spacing:2px;padding:10px 12px}.nav button{width:100%;display:flex;align-items:center;gap:11px;text-align:left;border:0;background:transparent;color:#9cabc1;padding:12px;border-radius:12px;margin:2px 0}.nav button.active{background:linear-gradient(100deg,#6be1d51c,#809cff20);color:#effaff;box-shadow:inset 2px 0 var(--cyan)}.nav .ico{width:22px;text-align:center;font-size:16px}.nav-foot{border-top:1px solid var(--line);margin-top:12px;padding:15px 10px 5px;color:#7788a3;font-size:11px}
+.main{min-width:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}.stat{padding:15px 17px}.stat small{color:var(--muted);font-size:11px}.stat strong{display:block;font-size:21px;margin-top:4px}.stat em{font-style:normal;color:var(--cyan);font-size:10px;margin-left:5px}
+.content-card{padding:22px;min-height:440px}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:20px}.section-head h3{font-size:19px;margin:0 0 4px}.section-head p{margin:0;color:var(--muted);font-size:12px}.pill{font-size:10px;border:1px solid #64e4df44;color:var(--cyan);padding:5px 9px;border-radius:30px;white-space:nowrap}
+.panel{background:#ffffff05;border:1px solid var(--line);border-radius:15px;padding:16px;margin:12px 0}.panel-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;font-weight:650}.panel-title small{font-weight:400;color:var(--muted)}.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{min-width:0}.field.full{grid-column:1/-1}.field label{display:block;color:#aab9cf;font-size:11px;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #8ba2c526;background:#0a1220;color:var(--text);border-radius:10px;padding:11px 12px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#64e4df99;box-shadow:0 0 0 3px #64e4df12}.field textarea{min-height:100px;resize:vertical}.hint{color:#71829d;font-size:10px;margin-top:6px}.toggle-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.toggle-row:last-child{border:0}.toggle-row b{font-size:12px}.toggle-row small{display:block;color:var(--muted);font-size:10px}.switch{appearance:none;width:42px;height:24px;background:#344158;border-radius:20px;position:relative;flex:none;transition:.2s}.switch:before{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;background:#a9b7cb;border-radius:50%;transition:.2s}.switch:checked{background:#48cfc1}.switch:checked:before{left:21px;background:#07131b}
+.source{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#0b1423}.source strong{font-size:12px}.source small{display:block;color:var(--muted);font-size:10px;overflow-wrap:anywhere}.source-actions{display:flex;gap:6px}.mini{padding:7px 9px;font-size:10px;border-radius:9px}.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed #8193b333;border-radius:13px}.footer{color:#65758f;text-align:center;font-size:10px;margin-top:20px}.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#eafcff;color:#07131b;padding:10px 16px;border-radius:12px;font-weight:700;box-shadow:0 10px 35px #0005;transition:.25s;z-index:5}.toast.show{opacity:1;transform:translate(-50%,0)}.tab{display:none}.tab.active{display:block}.danger{color:#ff9b9b;border-color:#ff777733}.code{font-family:ui-monospace,monospace;color:#9ce9e2;font-size:11px;overflow-wrap:anywhere}
+@media(max-width:760px){.shell{padding:17px 13px 40px}.top{margin-bottom:17px}.version{display:none}.hero{padding:23px 20px;border-radius:22px}.layout{grid-template-columns:1fr}.nav{position:static;display:flex;overflow-x:auto;gap:3px;padding:7px;white-space:nowrap}.nav-label,.nav-foot{display:none}.nav button{width:auto;flex:none;padding:10px 12px;font-size:11px}.nav .ico{display:none}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:17px}.content-card{padding:16px;min-height:400px}.field-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.section-head{margin-bottom:14px}.source{grid-template-columns:1fr}.source-actions{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top"><div class="brand"><div class="logo">Y</div><div><h1>YVORA CONFIG</h1><small>MEDIA SOURCE CONTROL CENTER</small></div></div><div class="topright"><span class="status" id="mode">● 连接中</span><button class="btn primary" id="saveall">保存</button></div></header>
+<div id="notice" style="margin:0 0 16px;padding:14px 18px;border:1px solid #f8717188;border-radius:15px;background:#f871711f;color:#fecaca;font-weight:700;text-align:center">公告：限制最高同时播放3台设备！严禁多人使用！</div>
+<section class="hero"><div class="tagline">ONE CENTER · FULL CONTROL</div><h2>让每一次观影，<br>都恰到好处。</h2><p>账号、线程和缓存，都在这里设置。</p></section>
+<div class="layout"><aside class="nav"><div class="nav-label">WORKSPACE</div><button class="active" data-tab="account"><span class="ico">✧</span>海搜账号</button><button data-tab="playback"><span class="ico">▷</span>播放设置</button><button data-tab="sources"><span class="ico">▤</span>站点排序</button><button data-tab="danmu"><span class="ico">✦</span>弹幕服务</button><button data-tab="search"><span class="ico">⌕</span>结果排序</button><button data-tab="ui"><span class="ico">◐</span>界面偏好</button><button data-tab="check"><span class="ico">✚</span>站点体检</button><button data-tab="backup"><span class="ico">⚙</span>导出导入</button></aside><main class="main">
+<div class="stats"><div class="stat"><small>站点</small><strong id="siteCount">–</strong></div><div class="stat"><small>线程</small><strong id="threadStat">–</strong></div><div class="stat"><small>海搜</small><strong id="hsStat">–</strong></div></div>
+<section class="content-card tab active" id="account"><div class="section-head"><div><h3>海搜账号</h3><p>YVORA盘搜索要用你自己的账号</p></div><span class="pill">ACCOUNT</span></div><div class="panel"><div class="panel-title">当前状态 <small id="keyState">读取中</small></div></div>
+<div class="panel"><div class="panel-title">还没有账号？</div><p style="margin:0 0 8px;color:#aab9cf">1. 打开海搜网站 <span class="code">https://haisou.cc</span><br>2. 点右上角头像，选“注册账号”<br>3. 回来登录；或在网站底部“开放接口”复制密钥</p><div class="hero-actions"><a class="btn primary" href="https://haisou.cc" style="text-decoration:none">打开海搜网站</a><button class="btn" id="copyurl">复制网址</button></div></div>
+<div class="panel"><div class="panel-title">账号登录</div><div class="field-grid"><div class="field"><label>账号或邮箱</label><input id="user" autocapitalize="off" autocomplete="off"></div><div class="field"><label>密码（不保存）</label><input id="pass" type="password"></div></div><div class="hero-actions"><button class="btn primary" id="login">登录</button></div></div>
+<div class="panel"><div class="panel-title">开放密钥</div><div class="field"><label>在海搜网站底部“开放接口”里复制</label><input id="key" autocapitalize="off" autocomplete="off"></div><div class="hero-actions"><button class="btn primary" id="savekey">保存密钥</button><button class="btn danger" id="clearkey">清除密钥</button></div></div></section>
+<section class="content-card tab" id="playback"><div class="section-head"><div><h3>播放设置</h3><p>线程只影响网盘播放</p></div><span class="pill">PLAYER</span></div><div class="panel"><div class="panel-title">夸克线程</div><div class="hero-actions"><button class="btn" data-t="64">64 线程</button><button class="btn" data-t="96">96 线程</button><button class="btn" data-t="128">128 线程</button></div></div>
+<div class="panel"><div class="toggle-row"><div><b>提速</b><small>备用域名同时试、文件夹同时读、缓存结果</small></div><input class="switch" type="checkbox" id="fast" checked></div></div>
+<div class="panel"><div class="panel-title">缓存</div><button class="btn" id="cache">清除缓存</button></div></section>
+<section class="content-card tab" id="sources"><div class="section-head"><div><h3>站点排序</h3><p>用箭头调整切换站点里的顺序</p></div><span class="pill">SOURCE HUB</span></div><div class="panel"><div id="sourceList"></div></div></section>
+<section class="content-card tab" id="danmu"><div class="section-head"><div><h3>弹幕服务</h3><p>能否显示取决于播放器</p></div><span class="pill">DANMAKU</span></div><div class="panel"><div class="field"><label>弹幕服务器地址</label><input id="dmUrl" placeholder="https://..."></div><div class="toggle-row"><div><b>启用弹幕</b></div><input class="switch" type="checkbox" id="dmOn"></div><div class="hero-actions"><button class="btn primary" id="dmSave">保存</button><button class="btn" id="dmTest">检测连接</button></div></div></section>
+<section class="content-card tab" id="search"><div class="section-head"><div><h3>结果排序</h3><p>各站之间的顺序由 App 决定</p></div><span class="pill">DISCOVERY</span></div><div class="panel"><div class="toggle-row"><div><b>4K 靠前</b><small>单个站的结果里，4K 排在前面</small></div><input class="switch" type="checkbox" id="rank4k"></div><div class="toggle-row"><div><b>合并重复</b><small>去掉单个站里的同名结果</small></div><input class="switch" type="checkbox" id="dedupe"></div></div></section>
+<section class="content-card tab" id="ui"><div class="section-head"><div><h3>界面偏好</h3><p>只改变这个配置页面</p></div><span class="pill">PERSONALIZE</span></div><div class="panel"><div class="field-grid"><div class="field"><label>主题</label><select id="theme"><option value="blue">深空蓝</option><option value="black">极夜黑</option><option value="gray">雾面灰</option></select></div><div class="field"><label>密度</label><select id="density"><option value="normal">舒适</option><option value="tight">紧凑</option></select></div></div><div class="toggle-row"><div><b>显示欢迎横幅</b></div><input class="switch" type="checkbox" id="banner"></div></div></section>
+<section class="content-card tab" id="check"><div class="section-head"><div><h3>站点体检</h3><p>打开每个站的首页测一遍，不含搜索和播放</p></div><span class="pill">HEALTH</span></div><div class="panel"><button class="btn primary" id="runcheck">开始体检</button><div id="checkList"></div></div></section>
+<section class="content-card tab" id="backup"><div class="section-head"><div><h3>导出导入</h3><p>换设备时带走设置</p></div><span class="pill">BACKUP</span></div><div class="panel"><div class="panel-title">配置内容 <small>不含密钥和密码</small></div><div class="field"><textarea id="cfg" placeholder="导出后在这里复制；导入时粘贴到这里"></textarea></div><div class="hero-actions"><button class="btn primary" id="exp">导出并复制</button><button class="btn" id="imp">导入</button></div></div></section>
+</main></div><div class="footer">© YVORA CONFIG CENTER · v36</div></div><div class="toast" id="toast"></div>
+<script>
+const $=(i)=>document.getElementById(i);let timer,online=false;
+let st={key:'',qthread:96,sites:['豆瓣','直站示例','盘站示例'].map((n,i)=>({key:'demo'+i,name:n})),danmu:{url:'',on:false},sort:{rank4k:true,dedupe:true},ui:{theme:'blue',density:'normal',banner:true}};
+const THEMES={blue:'#090d18',black:'#000000',gray:'#262a31'};
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>t.classList.remove('show'),3000)}
+function show(){$('keyState').textContent=st.key?'已填写 …'+st.key:'未填写';$('hsStat').textContent=st.key?'已设置':'未设置';$('threadStat').textContent=st.qthread;$('siteCount').textContent=st.sites.length;
+for(const b of document.querySelectorAll('[data-t]'))b.classList.toggle('primary',+b.dataset.t===st.qthread);
+$('dmUrl').value=st.danmu.url;$('dmOn').checked=st.danmu.on;$('rank4k').checked=st.sort.rank4k;$('dedupe').checked=st.sort.dedupe;
+$('fast').checked=st.fast!==false;$('theme').value=st.ui.theme;$('density').value=st.ui.density;$('banner').checked=st.ui.banner;
+document.body.style.backgroundColor=THEMES[st.ui.theme]||THEMES.blue;document.body.style.backgroundImage=st.ui.theme==='blue'?'':'none';document.body.style.zoom=st.ui.density==='tight'?0.9:1;document.querySelector('.hero').style.display=st.ui.banner?'':'none';
+const box=$('sourceList');box.textContent='';st.sites.forEach((s,i)=>{const row=document.createElement('div');row.className='source';row.style.gridTemplateColumns='1fr auto';const n=document.createElement('strong');n.textContent=s.name;const a=document.createElement('div');a.className='source-actions';
+for(const [label,d] of [['↑',-1],['↓',1]]){const b=document.createElement('button');b.className='btn mini';b.textContent=label;b.onclick=()=>{const j=i+d;if(j<0||j>=st.sites.length)return;const l=[...st.sites];[l[i],l[j]]=[l[j],l[i]];save({order:l.map(x=>x.key)},{sites:l})};a.append(b)}row.append(n,a);box.append(row)})}
+async function load(){try{const r=await fetch('/website/data');if(!r.ok)throw 0;const d=await r.json();st={...st,...d,sites:d.sites||[]};online=true;$('mode').textContent='● 已连接'}catch(e){$('mode').textContent='● 预览模式'}show()}
+async function send(body){const r=await fetch('/website/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});return (await r.json()).msg}
+async function save(body,local){if(!online){if(local){Object.assign(st,local);show()}return toast('预览模式，不会真正保存')}toast('处理中…');try{toast(await send(body));await load()}catch(e){toast('请求失败')}}
+for(const b of document.querySelectorAll('.nav button'))b.onclick=()=>{for(const x of document.querySelectorAll('.tab'))x.classList.toggle('active',x.id===b.dataset.tab);for(const x of document.querySelectorAll('.nav button'))x.classList.toggle('active',x===b)};
+$('login').onclick=()=>{const user=$('user').value.trim(),pass=$('pass').value;if(!user||!pass)return toast('账号和密码都要填');save({user,pass});$('pass').value=''};
+$('savekey').onclick=()=>{const key=$('key').value.trim();if(!key)return toast('请先粘贴密钥');save({key});$('key').value=''};
+$('clearkey').onclick=()=>save({key:''});$('cache').onclick=()=>save({clear:true});
+for(const b of document.querySelectorAll('[data-t]'))b.onclick=()=>save({qthread:+b.dataset.t},{qthread:+b.dataset.t});
+const dm=()=>({url:$('dmUrl').value.trim().replace(/\\/+$/,''),on:$('dmOn').checked});
+$('dmSave').onclick=()=>save({danmu:dm()},{danmu:dm()});$('dmTest').onclick=()=>save({danmuTest:dm().url});
+for(const id of ['rank4k','dedupe'])$(id).onchange=()=>{const sort={rank4k:$('rank4k').checked,dedupe:$('dedupe').checked};save({sort},{sort})};
+for(const id of ['theme','density','banner'])$(id).onchange=()=>{const ui={theme:$('theme').value,density:$('density').value,banner:$('banner').checked};save({ui},{ui})};
+$('exp').onclick=()=>{$('cfg').value=JSON.stringify({qthread:st.qthread,order:st.sites.map(x=>x.key),danmu:st.danmu,sort:st.sort,ui:st.ui});$('cfg').select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}toast(ok?'已复制':'请长按文本框手动复制')};
+$('imp').onclick=()=>{let c;try{c=JSON.parse($('cfg').value);if(!c||typeof c!=='object')throw 0}catch(e){return toast('内容格式不对')}const local={};for(const k of ['qthread','danmu','sort','ui'])if(c[k]!==undefined)local[k]=c[k];save({import:c},local)};
+$('copyurl').onclick=()=>{const t=document.createElement('textarea');t.value='https://haisou.cc';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();toast(ok?'网址已复制':'请长按网址复制')};
+$('saveall').onclick=async()=>{const user=$('user').value.trim(),pass=$('pass').value,key=$('key').value.trim();
+const all={qthread:st.qthread,danmu:dm(),sort:{rank4k:$('rank4k').checked,dedupe:$('dedupe').checked},ui:{theme:$('theme').value,density:$('density').value,banner:$('banner').checked}};
+if(!online){Object.assign(st,all);show();return toast('预览模式，不会真正保存')}
+toast('保存中…');try{const msgs=[await send(all)];if(key)msgs.push(await send({key}));else if(user&&pass)msgs.push(await send({user,pass}));$('key').value='';$('pass').value='';await load();toast(msgs.join('；'))}catch(e){toast('请求失败')}};
+$('fast').onchange=()=>save({fast:$('fast').checked},{fast:$('fast').checked});
+$('runcheck').onclick=async()=>{if(!online)return toast('预览模式，接入后才能体检');const btn=$('runcheck'),box=$('checkList');btn.disabled=true;btn.textContent='体检中，约半分钟…';box.textContent='';
+try{const r=await (await fetch('/website/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({check:true})})).json();
+for(const x of r.results){const row=document.createElement('div');row.className='source';const n=document.createElement('strong');n.textContent=x.name;const t=document.createElement('span');t.textContent=x.text;t.style.color={ok:'var(--good)',slow:'var(--warn)',bad:'#ff9b9b'}[x.state];row.append(n,t);box.append(row)}toast(r.msg)}catch(e){toast('体检失败')}btn.disabled=false;btn.textContent='重新体检'};
+load();
+</script>
+</body></html>`;
+  }
+});
+
 // node_modules/axios/lib/helpers/bind.js
 function bind(fn, thisArg) {
   return function wrap2() {
@@ -14936,20 +15022,20 @@ async function resolvePlayback(entry) {
       return value;
     }
   };
-  const results = [];
+  const results2 = [];
   let lastError;
   for (const item of payload.data.playAddr) {
     try {
       if (typeof (item == null ? void 0 : item.m3u8FileDomain) !== "string" || typeof item.addr !== "string") throw fail("媒体地址字段缺失");
       const raw = decodeField(item.m3u8FileDomain) + decodeField(item.addr);
       if (!httpUrl(raw)) throw fail("媒体地址格式异常");
-      results.push({ name: label([item.desc, item.title].filter(Boolean).join(" ")) || "默认", url: rewriteMediaUrl(raw, script), headers: { "User-Agent": "" } });
+      results2.push({ name: label([item.desc, item.title].filter(Boolean).join(" ")) || "默认", url: rewriteMediaUrl(raw, script), headers: { "User-Agent": "" } });
     } catch (error) {
       lastError = error;
     }
   }
-  if (!results.length) throw lastError || fail("上游未返回可播放的媒体地址");
-  return results;
+  if (!results2.length) throw lastError || fail("上游未返回可播放的媒体地址");
+  return results2;
 }
 async function play(request4) {
   var _a2;
@@ -14963,16 +15049,16 @@ async function play(request4) {
     throw fail("播放 ID 无效，请重新打开详情");
   }
   const data3 = await api("/pc/video/play", { id: payload.id, play: payload.play, part: payload.part });
-  const results = [];
+  const results2 = [];
   let lastError;
   for (const entry of Array.isArray(data3) ? data3 : []) {
     try {
-      results.push(...await resolvePlayback(entry));
+      results2.push(...await resolvePlayback(entry));
     } catch (error) {
       lastError = error;
     }
   }
-  const unique = results.filter((item, index2) => results.findIndex((other) => other.url === item.url) === index2);
+  const unique = results2.filter((item, index2) => results2.findIndex((other) => other.url === item.url) === index2);
   if (!unique.length) throw lastError || fail("此剧集暂无可用线路");
   return {
     parse: 0,
@@ -19212,17 +19298,17 @@ function select(selector, root2, options = {}, limit = Infinity) {
     return find2(root2, selector);
   }
   const [plain, filtered] = groupSelectors((0, import_css_what5.parse)(selector));
-  const results = filtered.map((sel) => findFilterElements(root2, sel, options, true, limit));
+  const results2 = filtered.map((sel) => findFilterElements(root2, sel, options, true, limit));
   if (plain.length) {
-    results.push(findElements(root2, plain, options, limit));
+    results2.push(findElements(root2, plain, options, limit));
   }
-  if (results.length === 0) {
+  if (results2.length === 0) {
     return [];
   }
-  if (results.length === 1) {
-    return results[0];
+  if (results2.length === 1) {
+    return results2[0];
   }
-  return uniqueSort(results.reduce((a, b) => [...a, ...b]));
+  return uniqueSort(results2.reduce((a, b) => [...a, ...b]));
 }
 function findFilterElements(root2, selector, options, queryForSelector, totalLimit) {
   const filterIndex = selector.findIndex(isFilter);
@@ -21749,7 +21835,7 @@ function createSpider(ctx = {}) {
     return pending.get(base2);
   };
   const resolve2 = (token, base2) => api3("GET", "/v1/playback/resolve/" + encodeURIComponent(token) + "?view=compact", void 0, base2);
-  const probe = async (url2, header, hint, deadline, depth = 0) => {
+  const probe2 = async (url2, header, hint, deadline, depth = 0) => {
     if (!isMediaUrl(url2, hint) || Date.now() >= deadline) return "";
     const hls = hint === "hls" || /\.m3u8(?:[?#]|$)/i.test(url2);
     const response = await client.external(url2, { headers: { ...header, ...!hls ? { Range: "bytes=0-4095" } : {} }, timeout: Math.max(100, Math.min(4e3, deadline - Date.now())), responseType: "arraybuffer", maxContentLength: 512 * 1024 });
@@ -21759,7 +21845,7 @@ function createSpider(ctx = {}) {
     if (manifest.startsWith("#EXTM3U")) {
       const first3 = manifest.split(/\r?\n/).find((line) => line.trim() && !line.trim().startsWith("#"));
       if (!first3) return "";
-      if (manifest.includes("#EXT-X-STREAM-INF")) return depth < 2 ? probe(absoluteUrl(first3.trim(), response.url), header, "hls", deadline, depth + 1) : "";
+      if (manifest.includes("#EXT-X-STREAM-INF")) return depth < 2 ? probe2(absoluteUrl(first3.trim(), response.url), header, "hls", deadline, depth + 1) : "";
       return "hls";
     }
     return bytes.length >= 12 && bytes.toString("ascii", 4, 8) === "ftyp" ? "mp4" : "";
@@ -21828,7 +21914,7 @@ function createSpider(ctx = {}) {
             url2 = absoluteUrl((_b = resolved.data.line) == null ? void 0 : _b.url);
             hint = lineHint(resolved.data.line);
           }
-          const format = await probe(url2, header, hint, deadline);
+          const format = await probe2(url2, header, hint, deadline);
           if (format) return { ...playResult(url2, header, format), ...selected && line !== selected ? { msg: "已切换到" + text3(line.label || "备用线路") } : {} };
         } catch {
         }
@@ -22257,15 +22343,15 @@ async function resolvePlay(client, body) {
 }
 async function register(fastify) {
   const client = createClient();
-  const results = /* @__PURE__ */ new Map(), resultPending = /* @__PURE__ */ new Map();
+  const results2 = /* @__PURE__ */ new Map(), resultPending = /* @__PURE__ */ new Map();
   function cachedResult(key) {
-    const entry = results.get(key);
+    const entry = results2.get(key);
     if (!entry || entry.revision !== client.revision() || Date.now() >= entry.expires) {
-      results.delete(key);
+      results2.delete(key);
       return;
     }
-    results.delete(key);
-    results.set(key, entry);
+    results2.delete(key);
+    results2.set(key, entry);
     return entry;
   }
   async function getCachedResult(key, ttl, load2) {
@@ -22277,9 +22363,9 @@ async function register(fastify) {
     const entry = { revision };
     const pending = load2().then((value) => {
       if (client.revision() === revision && resultPending.get(key) === entry) {
-        results.delete(key);
-        results.set(key, { revision, value, expires: Date.now() + ttl });
-        while (results.size > RESULT_CACHE_LIMIT) results.delete(results.keys().next().value);
+        results2.delete(key);
+        results2.set(key, { revision, value, expires: Date.now() + ttl });
+        while (results2.size > RESULT_CACHE_LIMIT) results2.delete(results2.keys().next().value);
       }
       return value;
     }).finally(() => {
@@ -23158,7 +23244,7 @@ var require_memstore = __commonJS({
           callback = allowSpecialUseDomain;
           allowSpecialUseDomain = true;
         }
-        const results = [];
+        const results2 = [];
         const promiseCallback = (0, utils_1.createPromiseCallback)(callback);
         if (!domain) {
           return promiseCallback.resolve([]);
@@ -23171,7 +23257,7 @@ var require_memstore = __commonJS({
               for (const key in pathIndex) {
                 const value = pathIndex[key];
                 if (value) {
-                  results.push(value);
+                  results2.push(value);
                 }
               }
             }
@@ -23184,7 +23270,7 @@ var require_memstore = __commonJS({
                 for (const key in pathIndex) {
                   const value = pathIndex[key];
                   if (value) {
-                    results.push(value);
+                    results2.push(value);
                   }
                 }
               }
@@ -23200,7 +23286,7 @@ var require_memstore = __commonJS({
           }
           pathMatcher(domainIndex);
         });
-        return promiseCallback.resolve(results);
+        return promiseCallback.resolve(results2);
       }
       /**
        * @internal No doc because this is an overload that supports the implementation
@@ -30259,6 +30345,7 @@ async function serve(req7, res) {
       if (sent) return this;
       sent = true;
       res.statusCode = this.statusCode;
+      if (globalThis.kukuAfter && this.statusCode === 200 && data3 && data3.constructor === Object) data3 = globalThis.kukuAfter(url2.pathname.split("/").pop(), body, data3, `http://${req7.headers.host}`);
       if (data3 && typeof data3.pipe === "function") {
         data3.on("error", () => res.destroy());
         res.on("close", () => data3.destroy && data3.destroy());
@@ -30273,7 +30360,7 @@ async function serve(req7, res) {
     }
   };
   try {
-    const out = await route.handler(request4, reply);
+    const out = url2.pathname.endsWith("/search") && globalThis.kukuCache ? await globalThis.kukuCache(`${url2.pathname}|${body.wd}|${body.page || 1}`, () => route.handler(request4, reply)) : await route.handler(request4, reply);
     if (!sent && !res.headersSent && !res.writableEnded) reply.send(out === reply ? void 0 : out);
   } catch (e) {
     console.log("error", url2.pathname, e.message);
@@ -30406,26 +30493,40 @@ async function pan(kind, path, body) {
   return (json2(r.text) || {}).data;
 }
 var isVideo = (f) => f.file && /\.(mp4|mkv|avi|ts|mov|m4v|flv|wmv|webm|rmvb|m2ts|iso)$/i.test(f.file_name || "");
-async function share(kind, url2) {
+var shares = /* @__PURE__ */ new Map();
+async function share(kind, url2, fresh) {
+  const key = kind + url2, hit = shares.get(key);
+  if (st.fast && !fresh && hit && Date.now() - hit.t < 3e5) return hit.v;
+  const v = await readShare(kind, url2);
+  if (v.files.length) {
+    shares.set(key, { t: Date.now(), v });
+    if (shares.size > 100) shares.delete(shares.keys().next().value);
+  }
+  return { ...v, files: [...v.files] };
+}
+async function readShare(kind, url2) {
   const id = (/\/s\/([0-9a-z]+)/i.exec(url2) || [])[1];
   if (!id) return { files: [] };
   const pwd = (/[?&](?:pwd|password)=([0-9a-z]{4})/i.exec(url2) || [])[1] || "";
   const token = (await pan(kind, "share/sharepage/token", { pwd_id: id, passcode: pwd }) || {}).stoken;
   const files = [], dirs = ["0"];
-  for (let n = 0; token && dirs.length && n < 12; n++) {
-    const dir = dirs.shift();
-    for (let page = 1; files.length < 200; page++) {
-      const q = new URLSearchParams({ pr: DRIVES[kind].list, fr: "pc", pwd_id: id, stoken: token, pdir_fid: dir, _page: page, _size: 50, _sort: "file_type:asc,file_name:asc" });
-      const list = (await pan(kind, "share/sharepage/detail?" + q) || {}).list || [];
-      for (const f of list) if (f.dir) dirs.push(f.fid);
-      else if (isVideo(f)) files.push(f);
-      if (list.length < 50) break;
-    }
+  for (let n = 0; token && dirs.length && n < 12; ) {
+    const batch = dirs.splice(0, Math.min(st.fast ? 4 : 1, 12 - n));
+    n += batch.length;
+    await Promise.all(batch.map(async (dir) => {
+      for (let page = 1; files.length < 200; page++) {
+        const q = new URLSearchParams({ pr: DRIVES[kind].list, fr: "pc", pwd_id: id, stoken: token, pdir_fid: dir, _page: page, _size: 50, _sort: "file_type:asc,file_name:asc" });
+        const list = (await pan(kind, "share/sharepage/detail?" + q) || {}).list || [];
+        for (const f of list) if (f.dir) dirs.push(f.fid);
+        else if (isVideo(f)) files.push(f);
+        if (list.length < 50) break;
+      }
+    }));
   }
   return { id, token, files };
 }
-async function direct(kind, url2, fid) {
-  const s = await share(kind, url2);
+async function direct(kind, url2, fid, fresh) {
+  const s = await share(kind, url2, fresh);
   const f = fid ? s.files.find((x) => x.fid === fid) : [...s.files].sort((a, b) => b.size - a.size)[0];
   if (!f) throw new Error("分享里没找到这个视频");
   const data3 = await pan(kind, `file/download?pr=${DRIVES[kind].dl}&fr=wechat`, { fids: [f.fid], fids_token: [f.share_fid_token || ""], pwd_id: s.id, stoken: s.token, speedup_session: "" });
@@ -30502,7 +30603,7 @@ async function proxy2(req7, res, it) {
   if (m) head["Content-Range"] = `bytes ${start}-${end2}/${total}`;
   res.writeHead(m ? 206 : 200, head);
   if (req7.method === "HEAD") return res.end();
-  const threads = it.threads || Math.max(8, Math.min(96, +cfg.qthread || 96));
+  const threads = it.threads || Math.max(8, Math.min(128, +cfg.qthread || 96));
   const chunk = it.chunk || BLOCK;
   const queue = [];
   let next2 = start, closed = false;
@@ -30569,7 +30670,7 @@ var api2 = {
     const d = await direct(kind, url2, fid);
     if (kind !== "夸克" || String(cfg.qaccel) === "0") return { parse: 0, url: d.url, header: d.header };
     const key = crypto6.createHash("md5").update(id).digest("hex");
-    streams.set(key, { ...d, renew: () => direct(kind, url2, fid) });
+    streams.set(key, { ...d, renew: () => direct(kind, url2, fid, true) });
     if (streams.size > 50) streams.delete(streams.keys().next().value);
     return { parse: 0, url: `${base2}/proxy/${key}` };
   }
@@ -30629,6 +30730,20 @@ async function get3(url2, hop = 0) {
   return r.text;
 }
 async function mirror(S, path, parse7) {
+  if (st.fast && S.hosts.length > 1) {
+    const won = await new Promise((done) => {
+      let left = S.hosts.length;
+      for (const host of S.hosts) get3(host + path).then((h3) => {
+        const out = parse7(h3, host);
+        if (out && (out.length || !Array.isArray(out))) done({ out, host });
+        else if (!--left) done(null);
+      }).catch(() => {
+        if (!--left) done(null);
+      });
+    });
+    if (won && won.host !== S.hosts[0]) S.hosts = [won.host, ...S.hosts.filter((h3) => h3 !== won.host)];
+    return won && won.out;
+  }
   let last2;
   for (const host of S.hosts) {
     try {
@@ -30726,12 +30841,11 @@ for (const key in SITES) SPIDERS[key] = panSite(SITES[key]);
 var fs = require("fs");
 var path_ = require("path");
 var os = require("os");
-var st = { qthread: 96, hosts: {} };
+var st = { fast: true, order: [], danmu: { url: "https://dandan.wenjian.de/wenjian", on: true }, sort: { rank4k: false, dedupe: false }, ui: { theme: "blue", density: "normal", banner: true }, qthread: 96 };
 var stFile = null;
-var BASE_HOSTS = {};
+var settingFiles = () => [process.env.NODE_PATH, __dirname, os.homedir(), os.tmpdir(), "."].filter(Boolean).map((d) => path_.join(d, "kuku_settings.json"));
 function loadSettings() {
-  for (const dir of [__dirname, os.homedir(), os.tmpdir()]) {
-    const f = path_.join(dir, "kuku_settings.json");
+  for (const f of settingFiles()) {
     try {
       st = { ...st, ...JSON.parse(fs.readFileSync(f, "utf8")) };
       stFile = f;
@@ -30739,13 +30853,13 @@ function loadSettings() {
     } catch (e) {
     }
   }
-  st.hosts = {};
-  apply();
+  delete st.hosts;
+  if (!st.danmu || typeof st.danmu !== "object") st.danmu = { url: "https://dandan.wenjian.de/wenjian", on: true };
+  cfg.qthread = st.qthread;
 }
 function saveSettings() {
-  apply();
-  for (const f of [stFile, ...[__dirname, os.homedir(), os.tmpdir()].map((d) => path_.join(d, "kuku_settings.json"))]) {
-    if (!f) continue;
+  cfg.qthread = st.qthread;
+  for (const f of [stFile, ...settingFiles()].filter(Boolean)) {
     try {
       fs.writeFileSync(f, JSON.stringify(st));
       stFile = f;
@@ -30755,41 +30869,18 @@ function saveSettings() {
   }
   return false;
 }
-function apply() {
-  cfg.qthread = st.qthread;
-  for (const k in SITES) {
-    BASE_HOSTS[k] = BASE_HOSTS[k] || SITES[k].hosts;
-    SITES[k].hosts = st.hosts[k] ? [st.hosts[k], ...BASE_HOSTS[k]] : BASE_HOSTS[k];
-    delete SITES[k].types;
-  }
-  if (st.hosts.kuku) cfg.host = st.hosts.kuku;
-}
 var allSites = () => [["kuku", "Y佬盘"], ...Object.entries(SITES).map(([k, v]) => [k, v.name])];
 var card2 = (vod_id, vod_name, vod_remarks = "") => ({ vod_id, vod_name, vod_remarks, vod_pic: "" });
-async function settingList(id, base2) {
-  if (id === "thread") return [64, 96].map((n) => card2("thread:" + n, n + " 线程", st.qthread === n ? "使用中" : ""));
-  return [card2("clear", "清除缓存")];
-}
+var WEB_CARD = () => [card2("web", "打开网页配置中心", "点我")];
 var setting = {
   init: async () => ({}),
-  home: async (_, base2) => ({ class: [["thread", "线程"], ["other", "其他"]].map(([type_id, type_name]) => ({ type_id, type_name })), filters: {}, list: await settingList("thread", base2) }),
-  category: async ({ id }, base2) => ({ page: 1, pagecount: 1, list: await settingList(id, base2) }),
+  home: async () => ({ class: [{ type_id: "web", type_name: "网页配置" }], filters: {}, list: WEB_CARD() }),
+  category: async () => ({ page: 1, pagecount: 1, list: WEB_CARD() }),
   search: async () => ({ list: [] }),
-  detail: async ({ id }, base2) => {
-    const vod3 = String(Array.isArray(id) ? id[0] : id);
-    const [act, v] = vod3.split(":");
-    let msg = "";
-    if (act === "thread") {
-      st.qthread = v === "64" ? 64 : 96;
-      msg = "已改为 " + st.qthread + " 线程";
-    } else if (act === "clear") {
-      streams.clear();
-      for (const k in jar) delete jar[k];
-      for (const k in SITES) delete SITES[k].types;
-      msg = "缓存已清除";
-    }
-    if (act === "thread" && !saveSettings()) msg += "(无法保存,重启后失效)";
-    return { list: [{ vod_id: vod3, vod_name: msg, vod_content: msg, vod_play_from: "", vod_play_url: "" }] };
+  detail: async (_, base2) => {
+    const opened = await openWeb(base2 + "/website").catch(() => false);
+    const tip = opened ? "" : "这个 App 没有弹出网页";
+    return { list: [{ vod_id: "web", vod_name: tip, vod_content: tip, vod_play_from: "", vod_play_url: "" }] };
   },
   play: async () => ({ parse: 0, url: "" })
 };
@@ -30858,14 +30949,33 @@ var pomo = {
   play: (body, base2) => api2.play(body, base2)
 };
 SPIDERS.pomo = pomo;
-var HS_KEY = "d5jTYxtdq_LciQsU3A6l04E5OyTRxVGkkjbFGJMj_hg";
+var HS_PUB = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzuIC517ofREFQXjhHYRTbHhyUPDBQtWkBPW19SFUuRmHgMfp5uPcXl/Rz09uWVgGrzHej8iipCZeaGmWFEQ9iwEDGmM2aFZ2vCIfiqlDmP/BWODhIDIwfqOdhs5+00QHm7aCHYblQ1bx61opIQZoUvDmKNiQBKTGiQeounKJ0ZOskrUkPun4AP0y6bPMcqsPelSIotmLRpi/x3JJBV2l1/LYAiOJ7vC0C04CVwSPb/XHotX/FpKJLdqhfY9Tudbc/aPHydLWRFuPdEg3WKI2+yRWuu+jLo8mcKQXIbPgLydxU/ND+9TgPNK0Q3Vs8s8gYDKBc0T5r8g2OEKqEfuyDQIDAQAB";
+var hsVisitor = crypto6.randomBytes(16).toString("hex");
+function hsHeaders(cookie) {
+  const raw = Buffer.from(JSON.stringify({ v: 1, id: hsVisitor, ts: Date.now(), n: crypto6.randomUUID ? crypto6.randomUUID() : crypto6.randomBytes(16).toString("hex"), ua: crypto6.createHash("sha256").update(UA5).digest("hex") }));
+  const key = crypto6.createPublicKey({ key: Buffer.from(HS_PUB, "base64"), format: "der", type: "spki" });
+  const ctx = crypto6.publicEncrypt({ key, padding: crypto6.constants.RSA_PKCS1_OAEP_PADDING, oaepHash: "sha256" }, raw).toString("base64");
+  return { "User-Agent": UA5, Referer: "https://haisou.cc/", Origin: "https://haisou.cc", Accept: "application/json", "Content-Type": "application/json", "X-HS-Client-Context": ctx, ...cookie ? { Cookie: cookie } : {} };
+}
+async function hsLogin(user, pass) {
+  const post = (path, body, cookie) => request3("https://haisou.cc" + path, { method: "POST", headers: hsHeaders(cookie), body: JSON.stringify(body) });
+  const r = await post("/api/v2/users/login", { identifier: user, password: pass });
+  const j = json2(r.text) || {};
+  const session = (/hs_web_session=[^;\s]+/.exec((r.headers["set-cookie"] || []).join(";")) || [])[0];
+  if (!j.success || !session) throw new Error(String((j.error || {}).message || j.message || "接口 " + r.status).slice(0, 30));
+  const k = json2((await post("/api/open/v1/developers/api-key", {}, session)).text) || {};
+  const key = String((k.data || {}).key || "").trim();
+  if (!key) throw new Error("登录成功但没取到密钥,去网站“开放接口”里复制");
+  return key;
+}
 var HS_KIND = { quark: ["夸克", "https://pan.quark.cn/s/"], uc: ["UC", "https://drive.uc.cn/s/"] };
 var HS_TABS = [["movie|热门", "电影·热门"], ["movie|豆瓣高分", "电影·高分"], ["movie|最新", "电影·最新"], ["tv|热门", "剧集·热门"], ["tv|国产剧", "国产剧"], ["tv|美剧", "美剧"], ["tv|韩剧", "韩剧"], ["tv|日剧", "日剧"], ["tv|日本动画", "日本动画"], ["tv|综艺", "综艺"], ["tv|纪录片", "纪录片"], ["tv|港剧", "港剧"]];
 var hsCache = /* @__PURE__ */ new Map();
 async function hsSearch(kw, page) {
+  if (!st.hsKey) throw new Error("还没填海搜密钥:在搜索框输入 海搜=你的密钥");
   const key = kw + "|" + page, hit = hsCache.get(key);
   if (hit && Date.now() - hit.t < 36e5) return hit.v;
-  const r = await request3("https://haisou.cc/api/open/v1/search", { method: "POST", headers: { "User-Agent": UA5, "Content-Type": "application/json", Authorization: "Bearer " + HS_KEY }, body: JSON.stringify({ query: kw, page, page_size: 30, platforms: ["quark", "uc"] }) });
+  const r = await request3("https://haisou.cc/api/open/v1/search", { method: "POST", headers: { "User-Agent": UA5, "Content-Type": "application/json", Authorization: "Bearer " + st.hsKey }, body: JSON.stringify({ query: kw, page, page_size: 30, platforms: ["quark", "uc"] }) });
   const j = json2(r.text) || {};
   if (!j.ok) throw new Error(r.status === 429 ? "海搜限流,过一会再试" : "海搜接口 " + r.status + " " + String((j.error || {}).message || "").slice(0, 30));
   const v = ((j.data || {}).items || []).map((x) => {
@@ -30885,7 +30995,7 @@ function hsGroup(items2) {
     if (!map2.has(name)) map2.set(name, []);
     map2.get(name).push([x.p, x.c, x.pw]);
   }
-  return [...map2].map(([name, shares]) => ({ vod_id: "hs:" + Buffer.from(JSON.stringify([name, shares.slice(0, 15)])).toString("base64url"), vod_name: name, vod_pic: "", vod_remarks: shares.length + " 个分享" }));
+  return [...map2].map(([name, shares2]) => ({ vod_id: "hs:" + Buffer.from(JSON.stringify([name, shares2.slice(0, 15)])).toString("base64url"), vod_name: name, vod_pic: "", vod_remarks: shares2.length + " 个分享" }));
 }
 var hsBoard = async (id, page, base2) => (await dbList(id, page, base2)).map((v) => ({ ...v, vod_id: "kw:" + v.vod_name }));
 var yvora = {
@@ -30898,21 +31008,207 @@ var yvora = {
   search: async ({ wd, page }) => ({ page: +page || 1, list: hsGroup(await hsSearch(String(wd).trim(), +page || 1)) }),
   detail: async ({ id }) => {
     const vod3 = String(Array.isArray(id) ? id[0] : id);
-    let name, shares;
+    let name, shares2, problem = "";
     if (vod3.startsWith("kw:")) {
       name = vod3.slice(3);
-      const all3 = await hsSearch(name, 1);
+      const all3 = await hsSearch(name, 1).catch((e) => {
+        problem = e.message;
+        return [];
+      });
       const same = all3.filter((x) => x.n.includes(name));
-      shares = (same.length ? same : all3).slice(0, 15).map((x) => [x.p, x.c, x.pw]);
-    } else [name, shares] = JSON.parse(Buffer.from(vod3.slice(3), "base64url").toString());
-    const items2 = shares.map(([p, c, pw]) => ({ kind: HS_KIND[p][0], url: HS_KIND[p][1] + c + (pw ? "?pwd=" + pw : ""), title: name }));
+      shares2 = (same.length ? same : all3).slice(0, 15).map((x) => [x.p, x.c, x.pw]);
+    } else [name, shares2] = JSON.parse(Buffer.from(vod3.slice(3), "base64url").toString());
+    const items2 = shares2.map(([p, c, pw]) => ({ kind: HS_KIND[p][0], url: HS_KIND[p][1] + c + (pw ? "?pwd=" + pw : ""), title: name }));
     const { from, urls } = await playLines(items2, false, name);
-    return { list: [{ vod_id: vod3, vod_name: name, vod_play_from: from.join("$$$") || "暂无夸克/UC资源", vod_play_url: urls.join("$$$") }] };
+    return { list: [{ vod_id: vod3, vod_name: name, vod_content: problem, vod_remarks: problem, vod_play_from: from.join("$$$") || problem || "暂无夸克/UC资源", vod_play_url: urls.join("$$$") }] };
   },
   play: (body, base2) => api2.play(body, base2)
 };
 SPIDERS.yvora = yvora;
+async function openWeb(url2) {
+  const port = typeof globalThis.catDartServerPort === "function" ? globalThis.catDartServerPort() : 0;
+  if (!port) return false;
+  const body = JSON.stringify({ action: "openInternalWebview", opt: { url: url2 } });
+  const r = await request3(`http://127.0.0.1:${port}/msg`, { method: "POST", headers: { "Content-Type": "application/json", "Content-Length": Buffer.byteLength(body) }, body, timeout: 5e3 });
+  return r.status < 300;
+}
+var WEB_PAGE = require_web();
+function clearCache() {
+  results.clear();
+  shares.clear();
+  streams.clear();
+  hsCache.clear();
+  for (const k in jar) delete jar[k];
+  for (const k in SITES) delete SITES[k].types;
+}
+async function website(req7, res, p, send) {
+  if (!/^(127\.0\.0\.1|localhost)(:|$)/.test(req7.headers.host || "")) return send(403, {});
+  if (p === "/website") {
+    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
+    return res.end(WEB_PAGE);
+  }
+  if (p === "/website/data") return send(200, { key: String(st.hsKey || "").slice(-4), qthread: st.qthread, sites: ordered().map(([key, name]) => ({ key, name })), danmu: st.danmu, sort: st.sort, ui: st.ui, fast: st.fast });
+  if (p !== "/website/save" || req7.method !== "POST" || !/^application\/json/.test(req7.headers["content-type"] || "")) return send(404, {});
+  const b = json2((await buffer2(req7)).toString()) || {};
+  let msg = "已保存";
+  try {
+    if (b.check) {
+      const results2 = await checkSites("http://" + req7.headers.host);
+      return send(200, { msg: "体检完成", results: results2 });
+    }
+    if (typeof b.fast === "boolean") {
+      st.fast = b.fast;
+      msg = b.fast ? "提速已开启" : "提速已关闭";
+    } else if (b.user && b.pass) {
+      st.hsKey = await hsLogin(String(b.user), String(b.pass));
+      hsCache.clear();
+      msg = "登录成功,密钥已保存";
+    } else if (typeof b.key === "string") {
+      const old = st.hsKey;
+      st.hsKey = b.key.trim();
+      hsCache.clear();
+      if (st.hsKey) {
+        try {
+          await hsSearch("庆余年", 1);
+          msg = "密钥可用,已保存";
+        } catch (e) {
+          st.hsKey = old;
+          throw e;
+        }
+      } else msg = "已清除密钥";
+    } else if (typeof b.danmuTest === "string") {
+      const u = b.danmuTest.replace(/\/+$/, "");
+      return send(200, { msg: /^https?:\/\/\S+$/.test(u) ? "弹幕服务器:" + await probe(u) : "请先填写 http 开头的地址" });
+    } else if (b.clear) {
+      clearCache();
+      return send(200, { msg: "缓存已清除" });
+    } else {
+      const c = b.import && typeof b.import === "object" ? b.import : b;
+      applyConfig(c);
+      if (c.order) msg = "顺序已保存,刷新订阅后生效";
+      else if (b.import) msg = "已导入";
+    }
+    if (!saveSettings()) msg += "(无法写入,重启后失效)";
+  } catch (e) {
+    msg = "失败:" + e.message;
+  }
+  return send(200, { msg });
+}
+function applyConfig(c) {
+  if (typeof c.fast === "boolean") st.fast = c.fast;
+  if ([64, 96, 128].includes(c.qthread)) st.qthread = c.qthread;
+  if (Array.isArray(c.order)) st.order = c.order.filter((k) => typeof k === "string").slice(0, 60);
+  if (c.danmu && typeof c.danmu.url === "string") {
+    const url2 = c.danmu.url.trim().replace(/\/+$/, "");
+    if (url2 && !/^https?:\/\/\S+$/.test(url2)) throw new Error("弹幕地址要以 http 开头");
+    st.danmu = { url: url2, on: !!c.danmu.on };
+    metas.clear();
+  }
+  if (c.sort) st.sort = { rank4k: !!c.sort.rank4k, dedupe: !!c.sort.dedupe };
+  if (c.ui) st.ui = { theme: ["blue", "black", "gray"].includes(c.ui.theme) ? c.ui.theme : "blue", density: c.ui.density === "tight" ? "tight" : "normal", banner: !!c.ui.banner };
+}
+function ordered() {
+  const all3 = [["douban", "「荐」豆瓣｜禁止倒卖 违者封禁IP"], ...DIRECT.sites.map((x) => [x.key, x.name]), ...allSites().flatMap(([k, n]) => k === "kuku" ? [[k, "「盘」" + n], ["yvora", "「盘」YVORA盘"]] : [[k, "「盘」" + n]]), ["pomo", "「盘」POMO原盘"]];
+  const pos = (k) => {
+    const i = st.order.indexOf(k);
+    return i < 0 ? 999 : i;
+  };
+  return all3.sort((a, b) => pos(a[0]) - pos(b[0]));
+}
+var fetchJson = async (url2) => json2((await request3(url2, { headers: { "User-Agent": UA5, Accept: "application/json" }, timeout: 6e3 })).text);
+async function probe(url2) {
+  const t = Date.now();
+  try {
+    const j = await fetchJson(url2 + "/api/v2/search/episodes?anime=" + encodeURIComponent("庆余年"));
+    return j && Array.isArray(j.animes) ? `可用 ${Date.now() - t}ms` : "返回格式不对";
+  } catch (e) {
+    return "连不上";
+  }
+}
+var metas = /* @__PURE__ */ new Map();
+var md52 = (s) => crypto6.createHash("md5").update(String(s)).digest("hex");
+function episodeNo(label5) {
+  const m = /[Ss]\d{1,2}[ ._-]?[Ee](\d{1,4})/.exec(label5) || /第\s*(\d{1,4})\s*[集话話期]/.exec(label5) || /(?:^|[\s\[._-])(?:EP?)?(\d{1,3})(?=$|[\s\]._-])/i.exec(label5);
+  return m ? +m[1] : 1;
+}
+async function danmuXml(key) {
+  const meta = metas.get(key);
+  let items2 = [];
+  if (meta && st.danmu.on && st.danmu.url) {
+    const name = String(meta.name).replace(/[\[【(（].*?[\]】)）]|4K|1080P|更新.*$|全\d+集/gi, "").trim();
+    const n = episodeNo(meta.label);
+    const j = await fetchJson(`${st.danmu.url}/api/v2/search/episodes?anime=${encodeURIComponent(name)}`);
+    const eps = (((j || {}).animes || [])[0] || {}).episodes || [];
+    const ep = eps.find((x2) => +x2.episodeNumber === n) || eps[n - 1];
+    if (ep) items2 = (await fetchJson(`${st.danmu.url}/api/v2/comment/${ep.episodeId}?withRelated=true`) || {}).comments || [];
+  }
+  const x = (t) => String(t).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g, "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  return '<?xml version="1.0" encoding="UTF-8"?><i>' + items2.map((c) => {
+    const [time, mode, color] = String(c.p).split(",");
+    return `<d p="${+time || 0},${+mode || 1},25,${+color || 16777215},0,0,0,0">${x(c.m)}</d>`;
+  }).join("") + "</i>";
+}
+globalThis.kukuAfter = (method, body, out, base2) => {
+  if (!out || typeof out !== "object") return out;
+  if (method === "detail") for (const vod3 of out.list || []) {
+    for (const line of String(vod3.vod_play_url || "").split("$$$")) for (const e of line.split("#")) {
+      const i = e.indexOf("$");
+      if (i > 0) metas.set(md52(e.slice(i + 1)), { name: vod3.vod_name, label: e.slice(0, i) });
+    }
+    while (metas.size > 3e3) metas.delete(metas.keys().next().value);
+  }
+  if (method === "play" && st.danmu.on && st.danmu.url && out.url && body && body.id) {
+    const danmaku = `${base2}/danmu?k=${md52(body.id)}`;
+    return { ...out, danmaku, extra: { ...out.extra, danmaku } };
+  }
+  if (method === "search" && Array.isArray(out.list)) {
+    let list = out.list;
+    if (st.sort.dedupe) list = [...new Map(list.map((v) => [v.vod_name, v])).values()];
+    if (st.sort.rank4k) {
+      const r = (v) => /4k|2160p|uhd/i.test(v.vod_name + " " + (v.vod_remarks || "")) ? 1 : 0;
+      list = [...list].sort((a, b) => r(b) - r(a));
+    }
+    return { ...out, list };
+  }
+  return out;
+};
 var DIRECT = (init_direct(), __toCommonJS(direct_exports));
+var results = /* @__PURE__ */ new Map();
+globalThis.kukuCache = async (key, fn) => {
+  if (!st.fast) return fn();
+  const hit = results.get(key);
+  if (hit && Date.now() - hit.t < 6e5) return hit.v;
+  const v = await fn();
+  if (v && v.list && v.list.length) {
+    results.set(key, { t: Date.now(), v });
+    if (results.size > 200) results.delete(results.keys().next().value);
+  }
+  return v;
+};
+async function checkSites(base2) {
+  const list = ordered(), out = [];
+  for (let i = 0; i < list.length; i += 6) out.push(...await Promise.all(list.slice(i, i + 6).map(async ([key, name]) => {
+    const t = Date.now();
+    try {
+      const r = await request3(`${base2}/spider/${key}/3/home`, { method: "POST", headers: { "Content-Type": "application/json", "Content-Length": 2 }, body: "{}", timeout: 12e3 });
+      const j = json2(r.text) || {}, ms = Date.now() - t, secs = (ms / 1e3).toFixed(1) + " 秒";
+      if (r.status !== 200) return { name, state: "bad", text: "打不开 " + String(j.error || r.status).slice(0, 30) };
+      if (!(j.list || []).length && !(j.class || []).length) return { name, state: "bad", text: "没有内容" };
+      if (!(j.list || []).length) {
+        const payload = JSON.stringify({ id: j.class[0] && j.class[0].type_id, page: 1, filters: {} });
+        const c = await request3(`${base2}/spider/${key}/3/category`, { method: "POST", headers: { "Content-Type": "application/json", "Content-Length": Buffer.byteLength(payload) }, body: payload, timeout: 12e3 });
+        const total = Date.now() - t, used = (total / 1e3).toFixed(1) + " 秒";
+        const n = ((json2(c.text) || {}).list || []).length;
+        if (c.status !== 200 || !n) return { name, state: "bad", text: "分类里也没有内容 " + used };
+        return { name, state: total > 5e3 ? "slow" : "ok", text: (total > 5e3 ? "偏慢 " : "可用 ") + used };
+      }
+      return { name, state: ms > 5e3 ? "slow" : "ok", text: (ms > 5e3 ? "偏慢 " : "可用 ") + secs };
+    } catch (e) {
+      return { name, state: "bad", text: "超时或连不上" };
+    }
+  })));
+  return out;
+}
 async function handle(req7, res) {
   const send = (code, obj) => {
     res.writeHead(code, { "Content-Type": "application/json; charset=utf-8" });
@@ -30922,8 +31218,16 @@ async function handle(req7, res) {
     const path = req7.url.split("?")[0];
     if (path === "/check") return send(200, { run: true });
     if (path === "/config") {
-      const sites2 = [["douban", "「荐」豆瓣｜禁止倒卖 违者封禁IP"], ...DIRECT.sites.map((x) => [x.key, x.name]), ...allSites().flatMap(([k, n]) => k === "kuku" ? [[k, "「盘」" + n], ["yvora", "「盘」YVORA盘"]] : [[k, "「盘」" + n]]), ["pomo", "「盘」POMO原盘"], ["setting", "配置中心"]].map(([key, name]) => ({ key, name, type: 3, api: `/spider/${key}/3`, ...key === "douban" ? { indexs: 1 } : {} }));
-      return send(200, { video: { sites: sites2 }, read: { sites: [] }, comic: { sites: [] }, music: { sites: [] }, pan: { sites: [] }, color: [] });
+      const sites2 = ordered();
+      sites2.splice(sites2.findIndex((x) => x[0] === "douban") + 1, 0, ["setting", "配置中心"]);
+      const list = sites2.map(([key, name]) => ({ key, name, type: 3, api: `/spider/${key}/3`, ...key === "douban" ? { indexs: 1 } : {} }));
+      return send(200, { video: { sites: list }, read: { sites: [] }, comic: { sites: [] }, music: { sites: [] }, pan: { sites: [] }, color: [] });
+    }
+    if (path === "/website" || path.startsWith("/website/")) return await website(req7, res, path, send);
+    if (path === "/danmu") {
+      const xml2 = await danmuXml(new URL(req7.url, "http://x").searchParams.get("k")).catch(() => "<i></i>");
+      res.writeHead(200, { "Content-Type": "text/xml; charset=utf-8" });
+      return res.end(xml2);
     }
     if (await DIRECT.serve(req7, res)) return;
     if (path === "/img") return await image(req7, res);
@@ -30936,8 +31240,9 @@ async function handle(req7, res) {
     if (!m || !own(SPIDERS, m[1]) || !own(SPIDERS[m[1]], m[2])) return send(404, {});
     const body = json2((await buffer2(req7)).toString() || "{}") || {};
     const base2 = "http://" + req7.headers.host;
-    const out = await SPIDERS[m[1]][m[2]](body, base2);
-    send(200, out);
+    const run = () => SPIDERS[m[1]][m[2]](body, base2);
+    const out = m[2] === "search" && m[1] !== "setting" ? await globalThis.kukuCache(`${m[1]}|${body.wd}|${body.page || 1}`, run) : await run();
+    send(200, m[1] === "setting" ? out : globalThis.kukuAfter(m[2], body, out, "http://" + req7.headers.host));
   } catch (e) {
     console.log("error", req7.url, e.message);
     if (res.headersSent) res.destroy();
@@ -30954,7 +31259,6 @@ exports.stop = async function() {
   if (server) server.close();
   server = null;
 };
-exports._test = { cards };
 /*! Copyright Kuu Miyazaki. SPDX-License-Identifier: MIT */
 /*! Bundled license information:
 
